@@ -1,5 +1,7 @@
 # LoadMitra
 
+[![CI](https://github.com/phanindra798/Loadmitra/actions/workflows/ci.yml/badge.svg)](https://github.com/phanindra798/Loadmitra/actions/workflows/ci.yml)
+
 India-first freight marketplace connecting **Shippers** with **Captains** (truck drivers/owners) — full loads, shared loads, and discounted return loads, with live tracking and transparent per-tonne price estimates.
 
 The repo is organized as **two frontends backed by one shared API**:
